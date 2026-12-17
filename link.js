@@ -1,23 +1,26 @@
-<script>
-const websiteLink = document.createElement("a");
+//thank u to my friend mattie fo rtelling me how to do this 
+window.addEventListener("DOMContentLoaded", function() {
 
-websiteLink.href = "https://leobastiens.space";
-websiteLink.textContent = "leobastiens.space";
-websiteLink.target = "_blank";
-websiteLink.rel = "noopener noreferrer";
+    const websiteLink = document.createElement("a");
 
-websiteLink.style.position = "fixed";
-websiteLink.style.bottom = "15px";
-websiteLink.style.right = "15px";
-websiteLink.style.zIndex = "999999";
-websiteLink.style.fontFamily = "Arial, sans-serif";
-websiteLink.style.fontSize = "13px";
-websiteLink.style.color = "#777";
-websiteLink.style.textDecoration = "none";
-websiteLink.style.background = "#fff";
-websiteLink.style.padding = "7px 10px";
-websiteLink.style.borderRadius = "5px";
-websiteLink.style.border = "1px solid #ddd";
+    websiteLink.href = "https://leobastiens.space";
+    websiteLink.textContent = "leobastiens.space";
+    websiteLink.target = "_blank";
+    websiteLink.rel = "noopener noreferrer";
 
-document.body.appendChild(websiteLink);
-</script>
+    websiteLink.style.position = "fixed";
+    websiteLink.style.bottom = "15px";
+    websiteLink.style.right = "15px";
+    websiteLink.style.zIndex = "99999999";
+    websiteLink.style.fontFamily = "Arial";
+    websiteLink.style.fontSize = "14px";
+    websiteLink.style.color = "#ffffff";
+    websiteLink.style.backgroundColor = "#222222";
+    websiteLink.style.padding = "10px 14px";
+    websiteLink.style.borderRadius = "6px";
+    websiteLink.style.textDecoration = "none";
+    websiteLink.style.display = "block";
+
+    document.body.appendChild(websiteLink);
+
+});
