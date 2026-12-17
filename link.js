@@ -4,7 +4,7 @@ window.addEventListener("DOMContentLoaded", function() {
     const websiteLink = document.createElement("a");
 
     websiteLink.href = "https://leobastiens.space";
-    websiteLink.textContent = "leobastiens.space";
+    websiteLink.textContent = "more sites by me";
     websiteLink.target = "_blank";
     websiteLink.rel = "noopener noreferrer";
 
