@@ -368,9 +368,9 @@ function createNote(id, d) {
 }
 
 
-let howMany = 0;
+let howMany = 200;
 try {
-  howMany = parseInt(localStorage.getItem("howManyNotes")) || 0;
+  howMany = parseInt(localStorage.getItem("howManyNotes") ?? 200);
 } catch (e) {}
 
 const notesQuery = howMany > 0 ? query(notesRef, limitToLast(howMany)) : notesRef;
