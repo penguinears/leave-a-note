@@ -157,7 +157,7 @@ canvas.onpointerdown = e => {
   ctx.moveTo(e.clientX - r.left, e.clientY - r.top);
 };
 
-// a clean copy of the blank note for the rubber to paint with
+
 const paper = document.createElement("canvas");
 paper.width = 500;
 paper.height = 500;
