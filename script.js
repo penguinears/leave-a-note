@@ -17,7 +17,6 @@ const app = initializeApp(firebaseConfig);
 const db = getDatabase(app);
 const notesRef = ref(db, "notes");
 
-const notesQuery = query(notesRef, limitToLast(200));
 
 const home = document.getElementById("home");
 const addBtn = document.getElementById("addNoteBtn");
@@ -157,7 +156,7 @@ canvas.onpointerdown = e => {
   ctx.moveTo(e.clientX - r.left, e.clientY - r.top);
 };
 
-
+// a clean copy of the blank note for the rubber to paint with
 const paper = document.createElement("canvas");
 paper.width = 500;
 paper.height = 500;
@@ -367,6 +366,14 @@ function createNote(id, d) {
 
   map.appendChild(n);
 }
+
+
+let howMany = 0;
+try {
+  howMany = parseInt(localStorage.getItem("howManyNotes")) || 0;
+} catch (e) {}
+
+const notesQuery = howMany > 0 ? query(notesRef, limitToLast(howMany)) : notesRef;
 
 onValue(notesQuery, snap => {
   snap.forEach(c => {
