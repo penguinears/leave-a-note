@@ -1,4 +1,3 @@
-//thank u to my friend mattie fo rtelling me how to do this 
 window.addEventListener("DOMContentLoaded", function() {
 
     const websiteLink = document.createElement("a");
@@ -22,5 +21,12 @@ window.addEventListener("DOMContentLoaded", function() {
     websiteLink.style.display = "block";
 
     document.body.appendChild(websiteLink);
+
+    // this code hides it when writing a note as a lot of people where pressing wrong button and i wamt more notes you know
+    const editor = document.getElementById("editor");
+
+    new MutationObserver(function() {
+        websiteLink.style.display = editor.style.display === "flex" ? "none" : "block";
+    }).observe(editor, { attributes: true, attributeFilter: ["style"] });
 
 });
